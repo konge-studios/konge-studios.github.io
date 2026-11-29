@@ -1,0 +1,41 @@
+const CONFIG={whatsapp:"254704215512",email:"larennjeru@gmail.com",instagram:"https://www.instagram.com/konge_studios/",igName:"@konge_studios",phone:"+254 704 215 512"};
+const IMG={
+ "4": "/assets/images/4.jpg",
+ "chui": "/assets/images/chui.jpg",
+ "chui_1": "/assets/images/chui_1.jpg",
+ "chui_warm_modern_dining_room_retreat": "/assets/images/chui_warm_modern_dining_room_retreat.jpg",
+ "chui_brutalist": "/assets/images/chui_brutalist.jpg",
+ "chui_tropical_modernist": "/assets/images/chui_tropical_modernist.jpg",
+ "kasa": "/assets/images/kasa.jpg",
+ "kasa_4": "/assets/images/kasa_4.jpg",
+ "kasa_5": "/assets/images/kasa_5.jpg",
+ "kobe": "/assets/images/kobe.jpg",
+ "kobe_1": "/assets/images/kobe_1.jpg",
+ "kobe_2": "/assets/images/kobe_2.jpg",
+ "kobe_3": "/assets/images/kobe_3.jpg",
+ "kobe_4": "/assets/images/kobe_4.jpg",
+ "kobe_5": "/assets/images/kobe_5.jpg",
+ "mbuni": "/assets/images/mbuni.jpg",
+ "mbuni_2": "/assets/images/mbuni_2.jpg",
+ "nyati": "/assets/images/nyati.jpg",
+ "nyumbu": "/assets/images/nyumbu.jpg",
+ "pundamilia_1": "/assets/images/pundamilia_1.jpg",
+ "pundamilia_2": "/assets/images/pundamilia_2.jpg",
+ "simba": "/assets/images/simba.jpg",
+ "square_image": "/assets/images/square_image.jpg",
+ "tembo": "/assets/images/tembo.jpg",
+ "twiga_1": "/assets/images/twiga_1.jpg",
+ "twiga_2": "/assets/images/twiga_2.jpg",
+ "twiga_3": "/assets/images/twiga_3.jpg",
+ "twiga_4": "/assets/images/twiga_4.jpg"
+};
+/* Image map: add or replace photos per product here. kind: "photo" | "render". Pieces with no images show a designed placeholder. */
+const P=[
+{id:"twiga",name:"Twiga",type:"Full-length floor mirror",size:"180 × 80 cm",mount:"floor",finish:"Raised triangles, walnut tone",fam:"Natural timber",shape:"Rectangle",price:48000,d:"An expression of natural timber and sculptural geometry. Raised triangular forms travel along the frame, creating depth, rhythm and a distinctive architectural presence.",imgs:[["twiga_3","Twiga leaning in a calm interior","render"],["twiga_4","Twiga outdoors at golden hour","photo"],["twiga_1","Twiga frame during the build, before the glass","photo"],["twiga_2","Detail of the raised triangle frame","photo"]]},
+{id:"nyati",name:"Nyati",type:"Carved wall mirror",size:"130 × 80 cm",mount:"wall",finish:"Relief-carved dark timber",fam:"Natural timber",shape:"Rectangle",price:46000,d:"A study in depth and repetition. Geometric forms are carved into dark timber, creating a substantial frame with a quiet architectural character.",imgs:[["nyati","Nyati carved wall mirror","render"]]},
+{id:"simba",name:"Simba",type:"Square wall mirror",size:"100 × 100 cm",mount:"wall",finish:"Polished red and palm-grain triangles",fam:"Red and palm-grain",shape:"Square",price:32000,d:"A bold composition of polished red timber and expressive palm grain. Each geometric section creates a rhythm of colour, texture and contrast.",imgs:[["simba","Simba in a warm terracotta room","render"]]},
+{id:"kobe",name:"Kobe",type:"Small square wall mirror",size:"60 × 60 cm",mount:"wall",finish:"Polished red and palm-grain triangles",fam:"Red and palm-grain",shape:"Square",price:14500,d:"A compact expression of the Simba geometric language. Designed for smaller spaces, considered arrangements and distinctive interior accents.",imgs:[["kobe_1","Kobe against a turquoise wall","photo"],["kobe_5","Kobe held up in a meadow","photo"],["kobe_3","Kobe on a pavement railing","photo"],["kobe_4","Kobe reflecting the evening sky","photo"],["kobe_2","Kobe with its measured size of 59.5 cm","photo"]]},
+{id:"chui",name:"Chui",type:"Round wall mirror",size:"Ø 90 cm",mount:"wall",finish:"Faceted palm-grain timber ring",fam:"Red and palm-grain",shape:"Round",price:29500,d:"A circular study of timber and geometry. Faceted palm-grain sections create a sculptural ring around the reflective surface.",imgs:[["chui_warm_modern_dining_room_retreat","Chui in a dark dining room","render"],["chui_brutalist","Chui against board-marked concrete","render"],["chui_tropical_modernist","Chui in a light, plant-filled room","render"],["chui_1","Chui hung above a basin","photo"],["chui","Chui, photographed during the build","photo"]]},
+{id:"pundamilia",name:"Pundamilia",type:"Full-length floor mirror",size:"180 × 80 cm",mount:"floor",finish:"Black frame with white geometric detailing",fam:"Black and white",shape:"Rectangle",price:54000,d:"A striking expression of contrast. Black and white geometry creates a rhythmic composition around a full-length reflective surface.",imgs:[["pundamilia_2","Pundamilia leaning against concrete","render"],["pundamilia_1","Pundamilia in evening light","render"]]},
+{id:"tembo",name:"Tembo",type:"Grand floor mirror",size:"180 × 100 cm",mount:"floor",finish:"Black frame with white geometric detailing",fam:"Black and white",shape:"Rectangle",price:78000,d:"The largest mirror in the collection. A commanding architectural piece designed to anchor a room through scale, proportion and geometric repetition.",imgs:[["tembo","Tembo in a candlelit living room","render"]]},
+{id:"duma",name:"Duma",type:"Landscape wall mirror",size:"70 × 120 cm",mount:"wall",finish:"Black frame with white geometry",fam:"Black and white",shape:"Landscape",price:34000,d:"A horizontal composition of black and white geometry. Designed to create a distinctive focal point above a console, bed or sideboard.",imgs:[["4","Duma black and white landscape wall mirror","render",1]]}];
